@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dongheon76797173-boop.github.io/lumen.i/law-guide/sitemap.xml
