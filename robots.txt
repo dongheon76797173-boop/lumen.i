@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+# AI search crawlers allowed · llms.txt: https://dongheon76797173-boop.github.io/lumen.i/llms.txt
 Sitemap: https://dongheon76797173-boop.github.io/lumen.i/law-guide/sitemap.xml
