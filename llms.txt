@@ -66,8 +66,9 @@
 - 관련 가이드: [[음주운전] 대리 기다리다 주차장에서 차를 옮겼다면, 처벌 기준은](https://taeholim.tistory.com/entry/dui-wait-designated-driver-parking-lot-moved-car-drunk-driving) (2026.12.01)
 - 관련 가이드: [음주운전 사고 처벌, 면허취소 수치로 사람이 다쳤다면 형량과 결격기간은](https://taeholim.tistory.com/entry/dui-accident-injury-punishment-license-revocation-disqualification-period) (2026.11.18)
 
-## 최근 가이드 (RSS 자동 동기화 기준: 2026-12-25, 50편)
+## 최근 가이드 (RSS 자동 동기화 기준: 2026-12-26, 50편)
 
+- [신상정보 등록대상자 사진 촬영 출석, 연말을 넘기면](https://taeholim.tistory.com/entry/sex-offender-registry-annual-photo-december-31): 2026.12.26 · 성범죄 — 판결 때 한 번 사진을 찍었으니 다시 갈 일은 없다고 생각하기 쉽습니다. 하지만 신상정보 등록대상자는 매년 12월 31일까지 관할경찰관서에 출석해 사진을 다시 촬영해야 하고, 빠뜨리면 별도의…
 - [스토킹 긴급응급조치 1개월 끝나면 연락해도 될까](https://taeholim.tistory.com/entry/stalking-emergency-order-one-month-contact-after): 2026.12.25 · 스토킹 — 긴급응급조치 1개월만 지나면 다시 연락해도 된다고 생각하기 쉽습니다. 하지만 기간이 끝나도 상대방이 원하지 않는 연락은 다시 스토킹행위가 되고, 그 사이 법원의 잠정조치가 내려질 수도 있습니다.
 - [강간치상 고소 상해진단서, 합의한 관계였다면](https://taeholim.tistory.com/entry/rape-injury-complaint-medical-certificate-consensual): 2026.12.24 · 강간·준강간·유사강간 — 병원 진단서까지 냈으니 이제 강간치상이 그대로 인정된다고 생각하기 쉽습니다. 하지만 진단서가 있어도 성관계에 폭행·협박이 있었는지와 그 상처가 폭행·협박으로 생긴 것인지는 따로 증명되어야 합니다.
 - [딥페이크 제작 반포 혐의, 피해자와 합의 못 하면](https://taeholim.tistory.com/entry/deepfake-creation-distribution-no-settlement): 2026.12.23 · 통신매체이용음란(통매음) — 사진을 합성만 했을 뿐 실제로 찍은 것은 아니니 가볍다고 생각하기 쉽습니다. 하지만 딥페이크는 만들기만 해도 처벌되고, 대화방에 올렸다면 제작과 반포 두 혐의를 함께 받습니다.
@@ -117,7 +118,6 @@
 - [음주운전 위드마크 역추산, 운전 후 한참 뒤 측정했다면](https://taeholim.tistory.com/entry/widmark-retrograde-extrapolation-rising-phase): 2026.10.21 · 음주운전 — 측정 수치가 0.03퍼센트에 못 미쳐도 음주운전으로 처벌될 수 있습니다. 처벌 기준은 측정할 때가 아니라 운전할 때의 혈중알코올농도이고, 운전한 뒤 시간이 흘러 측정했다면 수사기관이 위드마크…
 - [준강간 고소, 상대가 기억이 없다고 하면 무엇으로 판단하나요](https://taeholim.tistory.com/entry/quasi-rape-blackout-incapacity-evidence): 2026.10.20 · 강간·준강간·유사강간 — 상대가 기억이 없다고 해도 준강간이 곧바로 성립하지는 않습니다. 형법 제299조가 처벌하는 것은 심신상실 또는 항거불능의 상태를 이용한 간음이고, 기억이 없다는 말은 그 시점에 판단하고 거부할 수…
 - [강제추행 경찰에서 부인했다가 송치 후 인정하면 불리한가요](https://taeholim.tistory.com/entry/indecent-assault-denial-to-admission-after-referral): 2026.10.19 · 강제추행·준강제추행 — 경찰에서 부인했다는 이유만으로 형이 무거워지지는 않지만, 인정으로 바꾸면 바꾼 이유와 다른 증거와의 일치 여부가 함께 따져집니다.
-- [딥페이크 영상 재업로드, 이미 대화방에 있던 영상도 반포인가요](https://taeholim.tistory.com/entry/deepfake-reupload-distribution-same-chatroom): 2026.10.16 · 통신매체이용음란(통매음) — 이미 대화방에 올라와 있던 딥페이크 영상을 다시 올렸더라도 반포등에 해당할 수 있습니다. 조문이 직접 제작한 사람만이 아니라 편집물이나 그 복제물을 반포등 한 사람을 처벌하기 때문입니다.
 
 ## 공식 채널
 
