@@ -13,9 +13,9 @@
 ### 카메라등이용촬영(카촬죄)·불법촬영물
 
 - 핵심: 몰래카메라 촬영은 성폭력처벌법 제14조 제1항, 촬영물의 소지·구입·저장·시청은 같은 조 제4항(3년 이하 징역 또는 3천만원 이하 벌금)으로 처벌된다. 촬영물이 남지 않은 미수도 처벌되고, 현행범 체포 시에는 48시간 안에 구속영장 청구 여부가 정해진다.
+- 관련 가이드: [불법촬영 압수수색 뒤 자료별 혐의, 촬영과 반포·소지 구분](https://taeholim.tistory.com/entry/illegal-filming-seizure-material-charge-classification) (2026.12.28)
 - 관련 가이드: [카촬죄 휴대폰 가환부 신청, 포렌식 끝나도 안 돌려줄 때](https://taeholim.tistory.com/entry/illegal-filming-phone-provisional-return-after-forensics) (2026.12.20)
 - 관련 가이드: [[불법촬영] AVMOV 결제 후 수사 소식, 자수하면 형이 줄까](https://taeholim.tistory.com/entry/avmov-paid-viewing-voluntary-surrender-before-summons-checklist) (2026.12.14)
-- 관련 가이드: [[AVMOV] 225명 검거, 폐쇄돼도 저장 파일은 처벌 대상](https://taeholim.tistory.com/entry/avmov-225-arrested-site-closed-saved-files-punishable) (2026.12.12)
 
 ### 불법촬영물 사이트 이용(야코레드·AVMOV 등)
 
@@ -66,8 +66,9 @@
 - 관련 가이드: [[음주운전] 대리 기다리다 주차장에서 차를 옮겼다면, 처벌 기준은](https://taeholim.tistory.com/entry/dui-wait-designated-driver-parking-lot-moved-car-drunk-driving) (2026.12.01)
 - 관련 가이드: [음주운전 사고 처벌, 면허취소 수치로 사람이 다쳤다면 형량과 결격기간은](https://taeholim.tistory.com/entry/dui-accident-injury-punishment-license-revocation-disqualification-period) (2026.11.18)
 
-## 최근 가이드 (RSS 자동 동기화 기준: 2026-12-27, 50편)
+## 최근 가이드 (RSS 자동 동기화 기준: 2026-12-28, 50편)
 
+- [불법촬영 압수수색 뒤 자료별 혐의, 촬영과 반포·소지 구분](https://taeholim.tistory.com/entry/illegal-filming-seizure-material-charge-classification): 2026.12.28 · 카메라등이용촬영(카촬죄) — 압수된 영상이 많으니 전부 같은 죄로 무겁게 처벌받는다고 생각하기 쉽습니다. 하지만 압수된 자료는 자료마다 촬영, 반포, 소지, 아청물 소지 가운데 어디에 해당하는지 따로 나뉩니다.
 - [대구 오피스텔 단속, 영업 장부 압수됐다면 손님도 연락 올까](https://taeholim.tistory.com/entry/daegu-officetel-crackdown-ledger-customer-contact): 2026.12.27 · 성범죄 — 대구 동구 오피스텔 성매매 단속에서 영업용 휴대전화 8대와 영업 장부가 압수됐습니다. 현장에서 바로 걸리지 않았더라도 장부·계좌·통화 기록에 방문 정황이 남으면 추후 경찰 연락을 받을 수 있습니다.
 - [신상정보 등록대상자 사진 촬영 출석, 연말을 넘기면](https://taeholim.tistory.com/entry/sex-offender-registry-annual-photo-december-31): 2026.12.26 · 성범죄 — 판결 때 한 번 사진을 찍었으니 다시 갈 일은 없다고 생각하기 쉽습니다. 하지만 신상정보 등록대상자는 매년 12월 31일까지 관할경찰관서에 출석해 사진을 다시 촬영해야 하고, 빠뜨리면 별도의…
 - [스토킹 긴급응급조치 1개월 끝나면 연락해도 될까](https://taeholim.tistory.com/entry/stalking-emergency-order-one-month-contact-after): 2026.12.25 · 스토킹 — 긴급응급조치 1개월만 지나면 다시 연락해도 된다고 생각하기 쉽습니다. 하지만 기간이 끝나도 상대방이 원하지 않는 연락은 다시 스토킹행위가 되고, 그 사이 법원의 잠정조치가 내려질 수도 있습니다.
@@ -117,7 +118,6 @@
 - [공중밀집장소추행 현행범 체포, 첫 조사 전에 확인할 것](https://taeholim.tistory.com/entry/subway-molestation-flagrant-arrest-first-night): 2026.10.23 · 공중밀집장소추행 — 첫 조사 전에는 현재 상태가 체포인지 임의동행인지, 진술거부권과 변호인의 조력을 받을 권리를 고지받았는지, 휴대전화 제출 요구에 동의한다면 그 범위가 어디까지인지부터 확인해야 합니다.
 - [리딩방 상담만 했는데 사기 공범으로 입건됐다면, 방조와의 차이는](https://taeholim.tistory.com/entry/stock-chatroom-fraud-participation-degree): 2026.10.22 · 재산 범죄 — 리딩방에서 상담이나 공지만 맡았더라도 사기의 공동정범이나 방조범으로 입건될 수 있습니다. 직함보다 실제로 한 말과 행동, 그리고 편취 사실을 알았거나 그 가능성을 알면서도 받아들였는지가 기준입니다.
 - [음주운전 위드마크 역추산, 운전 후 한참 뒤 측정했다면](https://taeholim.tistory.com/entry/widmark-retrograde-extrapolation-rising-phase): 2026.10.21 · 음주운전 — 측정 수치가 0.03퍼센트에 못 미쳐도 음주운전으로 처벌될 수 있습니다. 처벌 기준은 측정할 때가 아니라 운전할 때의 혈중알코올농도이고, 운전한 뒤 시간이 흘러 측정했다면 수사기관이 위드마크…
-- [준강간 고소, 상대가 기억이 없다고 하면 무엇으로 판단하나요](https://taeholim.tistory.com/entry/quasi-rape-blackout-incapacity-evidence): 2026.10.20 · 강간·준강간·유사강간 — 상대가 기억이 없다고 해도 준강간이 곧바로 성립하지는 않습니다. 형법 제299조가 처벌하는 것은 심신상실 또는 항거불능의 상태를 이용한 간음이고, 기억이 없다는 말은 그 시점에 판단하고 거부할 수…
 
 ## 공식 채널
 
