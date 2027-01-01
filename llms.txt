@@ -34,9 +34,9 @@
 ### 강간·준강간·유사강간·강제추행·공중밀집장소추행
 
 - 핵심: 강간치상은 성관계와 폭행·협박, 상해 사이의 인과관계가 따로 증명되어야 한다. 준강간은 심신상실·항거불능 상태를 이용한 간음(형법 제299조), 유사강간은 법정형에 벌금이 없어 죄명 판단이 중요하다. 공중밀집장소추행은 신고·지목만으로 입건될 수 있어 첫 조사 전 수사 절차 확인이 필요하다.
+- 관련 가이드: [강제추행 공소장 받으면 증거 동의 여부 이렇게 정하세요](https://taeholim.tistory.com/entry/indecent-assault-indictment-evidence-consent-decision) (2027.01.01)
 - 관련 가이드: [아청강간 10년 뒤 고소, 공소시효와 강제성 다툼](https://taeholim.tistory.com/entry/minor-rape-complaint-after-ten-years-coercion-investigation-checklist) (2026.12.30)
 - 관련 가이드: [의제강간 부모 합의 거절, 혐의별로 나눠 대응하는 법](https://taeholim.tistory.com/entry/statutory-rape-minor-three-charges-settlement-refused-response) (2026.12.29)
-- 관련 가이드: [강간치상 고소 상해진단서, 합의한 관계였다면](https://taeholim.tistory.com/entry/rape-injury-complaint-medical-certificate-consensual) (2026.12.24)
 
 ### 아동·청소년 성범죄(아청법)
 
@@ -66,8 +66,9 @@
 - 관련 가이드: [[음주운전] 대리 기다리다 주차장에서 차를 옮겼다면, 처벌 기준은](https://taeholim.tistory.com/entry/dui-wait-designated-driver-parking-lot-moved-car-drunk-driving) (2026.12.01)
 - 관련 가이드: [음주운전 사고 처벌, 면허취소 수치로 사람이 다쳤다면 형량과 결격기간은](https://taeholim.tistory.com/entry/dui-accident-injury-punishment-license-revocation-disqualification-period) (2026.11.18)
 
-## 최근 가이드 (RSS 자동 동기화 기준: 2026-12-31, 50편)
+## 최근 가이드 (RSS 자동 동기화 기준: 2027-01-01, 50편)
 
+- [강제추행 공소장 받으면 증거 동의 여부 이렇게 정하세요](https://taeholim.tistory.com/entry/indecent-assault-indictment-evidence-consent-decision): 2027.01.01 · 강제추행·준강제추행 — 공소장을 받아 들고 상담실에 오신 분들이 제일 먼저 묻는 말은 이제 무엇부터 해야 하느냐입니다. 답은 7일 안에 낼 의견서와, 검사가 낸 증거에 동의할지 정하는 일입니다.
 - [성범죄 무고 손해배상 청구, 무고죄 재판과 순서는](https://taeholim.tistory.com/entry/false-accusation-sex-crime-damages-claim-order): 2026.12.31 · 형사사건 — 수사가 끝났으니 상대방은 바로 무고죄로 처벌받는다고 생각하기 쉽습니다. 하지만 무고죄는 신고 내용이 허위라는 점이 적극적으로 증명되어야 성립하고, 손해배상은 무고 고소와 별도로 민사소송으로…
 - [아청강간 10년 뒤 고소, 공소시효와 강제성 다툼](https://taeholim.tistory.com/entry/minor-rape-complaint-after-ten-years-coercion-investigation-checklist): 2026.12.30 · 아동·청소년 성범죄(아청법) — 10년이나 지났으니 공소시효가 끝났다고 생각하기 쉽습니다. 하지만 아동·청소년대상 성범죄의 공소시효는 피해자가 성년이 된 날부터 진행해서, 10년이 지났어도 수사가 시작될 수 있습니다.
 - [의제강간 부모 합의 거절, 혐의별로 나눠 대응하는 법](https://taeholim.tistory.com/entry/statutory-rape-minor-three-charges-settlement-refused-response): 2026.12.29 · 강간·준강간·유사강간 — 상대방도 원해서 만났으니 강간은 아니라고 생각하기 쉽습니다. 하지만 19세 이상이 16세 미만과 성관계를 하면 상대방이 응했더라도 의제강간이 될 수 있고, 부모가 합의를 거절해도 혐의마다 나눠…
@@ -117,7 +118,6 @@
 - [의사 강제추행 처벌, 약식명령 벌금형에 병원 취업제한이 한 줄 붙어 있었습니다](https://taeholim.tistory.com/entry/medical-license-sex-crime-investigation-employment-restriction): 2026.11.02 · 강제추행·준강제추행 — 벌금형이면 의료법상 면허취소 사유는 생기지 않지만, 병원에서 계속 일할 수 있는 것은 아닙니다.
 - [카촬죄 피해자를 특정할 수 없다면 처벌과 합의는 어떻게 되나요](https://taeholim.tistory.com/entry/illegal-filming-unidentified-victim): 2026.10.28 · 카메라등이용촬영(카촬죄) — 촬영된 사람이 누구인지 몰라도 성폭력범죄의 처벌 등에 관한 특례법 제14조 제1항의 구성요건은 달라지지 않습니다.
 - [불법촬영물 사이트 압수수색, 휴대폰 비밀번호 알려줘야 하나요](https://taeholim.tistory.com/entry/illegal-site-user-search-warrant-day-phone-password-participation): 2026.10.27 · 불법촬영물 사이트 — 형사소송법에는 휴대폰 비밀번호를 알려 줘야 한다고 정한 조항이 없습니다. 다만 비밀번호를 말하지 않는다고 해서 휴대폰 압수가 막히는 것은 아니고, 영장에 휴대전화가 적혀 있으면 기기는 가져갈 수…
-- [상간자 미행 촬영 스토킹 고소, 증거 수집이 목적이었다면](https://taeholim.tistory.com/entry/stalking-affair-lawsuit-evidence-following-filming): 2026.10.26 · 스토킹 — 증거를 모으려는 목적이었더라도 상간자를 여러 차례 따라가며 촬영했다면 스토킹범죄로 고소당할 수 있습니다.
 
 ## 공식 채널
 
