@@ -66,8 +66,9 @@
 - 관련 가이드: [[음주운전] 대리 기다리다 주차장에서 차를 옮겼다면, 처벌 기준은](https://taeholim.tistory.com/entry/dui-wait-designated-driver-parking-lot-moved-car-drunk-driving) (2026.12.01)
 - 관련 가이드: [음주운전 사고 처벌, 면허취소 수치로 사람이 다쳤다면 형량과 결격기간은](https://taeholim.tistory.com/entry/dui-accident-injury-punishment-license-revocation-disqualification-period) (2026.11.18)
 
-## 최근 가이드 (RSS 자동 동기화 기준: 2027-01-01, 50편)
+## 최근 가이드 (RSS 자동 동기화 기준: 2027-01-02, 50편)
 
+- [경찰 출석요구 전화 받았을 때 당황해도 이 말은 하지 마세요](https://taeholim.tistory.com/entry/police-summons-first-call-what-to-ask): 2027.01.02 · 경찰조사·초기대응 매뉴얼 — 모르는 번호로 걸려 온 전화에서 경찰서라는 말을 듣는 순간, 상담실에 오신 분들 대부분은 머릿속이 하얘졌다고 말씀하십니다.
 - [강제추행 공소장 받으면 증거 동의 여부 이렇게 정하세요](https://taeholim.tistory.com/entry/indecent-assault-indictment-evidence-consent-decision): 2027.01.01 · 강제추행·준강제추행 — 공소장을 받아 들고 상담실에 오신 분들이 제일 먼저 묻는 말은 이제 무엇부터 해야 하느냐입니다. 답은 7일 안에 낼 의견서와, 검사가 낸 증거에 동의할지 정하는 일입니다.
 - [성범죄 무고 손해배상 청구, 무고죄 재판과 순서는](https://taeholim.tistory.com/entry/false-accusation-sex-crime-damages-claim-order): 2026.12.31 · 형사사건 — 수사가 끝났으니 상대방은 바로 무고죄로 처벌받는다고 생각하기 쉽습니다. 하지만 무고죄는 신고 내용이 허위라는 점이 적극적으로 증명되어야 성립하고, 손해배상은 무고 고소와 별도로 민사소송으로…
 - [아청강간 10년 뒤 고소, 공소시효와 강제성 다툼](https://taeholim.tistory.com/entry/minor-rape-complaint-after-ten-years-coercion-investigation-checklist): 2026.12.30 · 아동·청소년 성범죄(아청법) — 10년이나 지났으니 공소시효가 끝났다고 생각하기 쉽습니다. 하지만 아동·청소년대상 성범죄의 공소시효는 피해자가 성년이 된 날부터 진행해서, 10년이 지났어도 수사가 시작될 수 있습니다.
@@ -117,7 +118,6 @@
 - [통매음 처벌, 헤어진 연인에게 신체사진 DM을 보냈다면](https://taeholim.tistory.com/entry/own-body-photo-dm-obscene-communication-civil-servant): 2026.11.03 · 통신매체이용음란(통매음) — 헤어지는 과정에서 감정이 격해져 인스타그램 DM으로 자기 몸 사진을 보낸 경우에도 통신매체이용음란죄가 문제됩니다.
 - [의사 강제추행 처벌, 약식명령 벌금형에 병원 취업제한이 한 줄 붙어 있었습니다](https://taeholim.tistory.com/entry/medical-license-sex-crime-investigation-employment-restriction): 2026.11.02 · 강제추행·준강제추행 — 벌금형이면 의료법상 면허취소 사유는 생기지 않지만, 병원에서 계속 일할 수 있는 것은 아닙니다.
 - [카촬죄 피해자를 특정할 수 없다면 처벌과 합의는 어떻게 되나요](https://taeholim.tistory.com/entry/illegal-filming-unidentified-victim): 2026.10.28 · 카메라등이용촬영(카촬죄) — 촬영된 사람이 누구인지 몰라도 성폭력범죄의 처벌 등에 관한 특례법 제14조 제1항의 구성요건은 달라지지 않습니다.
-- [불법촬영물 사이트 압수수색, 휴대폰 비밀번호 알려줘야 하나요](https://taeholim.tistory.com/entry/illegal-site-user-search-warrant-day-phone-password-participation): 2026.10.27 · 불법촬영물 사이트 — 형사소송법에는 휴대폰 비밀번호를 알려 줘야 한다고 정한 조항이 없습니다. 다만 비밀번호를 말하지 않는다고 해서 휴대폰 압수가 막히는 것은 아니고, 영장에 휴대전화가 적혀 있으면 기기는 가져갈 수…
 
 ## 공식 채널
 
